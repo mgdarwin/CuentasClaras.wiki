@@ -1,4 +1,4 @@
-### Historia de Usuario HU001
+
 
 |Identificador | HU001 |
 |----------|----------|
