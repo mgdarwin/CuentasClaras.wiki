@@ -7,7 +7,7 @@
 
 | Identificador  | Nombre               | Descripción     | Responsable         | 
 |----------------|----------------------|-----------------|---------------------|
-|[HU001](https://github.com/mgdarwin/CuentasClaras/wiki/Historia-de-Usuario-HU001) |Adicionar Viajero | Como Usuario de la plataforma deseo desde la lista de viajeros en la pantalla principal adicionar Viajeros para posteriormente asignarlos a las actividades y así generar funcionalidad a la plataforma. |	Darwin Moreno |
+|[HU001](https://github.com/mgdarwin/CuentasClaras/wiki/Detalle-historia-de-usuario-HU001) |Adicionar Viajero | Como Usuario de la plataforma deseo desde la lista de viajeros en la pantalla principal adicionar Viajeros para posteriormente asignarlos a las actividades y así generar funcionalidad a la plataforma. |	Darwin Moreno |
 |HU002 |Borrar Viajero |Como Usuario de la plataforma deseo deseo desde la lista de viajeros en la pantalla principal  poder eliminar Viajeros de la base de datos para depurar la aplicación cuando los usuarios ya no participan de las actividades ofrecidas. |	Darwin Moreno |
 |HU003 |Editar Viajero |Como Usuario de la plataforma deseo deseo desde la lista de viajeros en la pantalla principal poder editar la información de los Viajeros para así tener siempre actualizada la información en la aplicación. |	Darwin Moreno |
 |HU004 |Crear Actividad |Como Usuario de la plataforma quiero poder crear nuevas actividades desde la pantalla principal para que puedan ser desplegadas y asignadas a los viajeros. |	Darwin Moreno |
