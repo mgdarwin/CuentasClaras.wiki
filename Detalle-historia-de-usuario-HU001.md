@@ -1,3 +1,6 @@
+
+### 1. Detalle
+
 |Identificador | HU001 |
 |----------|----------|
 |__Nombre__ |Adicionar Viajero |
@@ -10,3 +13,17 @@
 | |* En caso de un error en el almacenado del nuevo viajero, se debe notificar al usuario y volver a la pantalla principal de vista de viajeros |
 |__Mockups__ |![1](https://github.com/mgdarwin/CuentasClaras/blob/main/Principal-Viajeros-Anadir.png) ![2](https://github.com/mgdarwin/CuentasClaras/blob/main/Principal-Viajeros-Anadir-Detalle.png)  |
 |__Autor__ |Darwin Moreno |
+
+
+### 2. Revisión
+
+
+|Criterio     |Comentario | Revisado por | Solucionado |
+|-------------|-----------|--------------|-------------|
+|Completo     |<< Comentario >>|@usuario|<< Si/No >>|
+|Consistente  |<< Comentario >>|@usuario|<< Si/No >>|
+|Negociable   |<< Comentario >>|@usuario|<< Si/No >>|
+|Valiosa      |<< Comentario >>|@usuario|<< Si/No >>|
+|Estimable    |<< Comentario >>|@usuario|<< Si/No >>|
+|Pequeña      |<< Comentario >>|@usuario|<< Si/No >>|
+|Comprobable  |<< Comentario >>|@usuario|<< Si/No >>|
