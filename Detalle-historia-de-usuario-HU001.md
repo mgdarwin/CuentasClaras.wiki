@@ -1,5 +1,3 @@
-
-
 |Identificador | HU001 |
 |----------|----------|
 |__Nombre__ |Adicionar Viajero |
