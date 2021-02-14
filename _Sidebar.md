@@ -5,7 +5,7 @@
 * [Historias de usuario de Darwin Moreno](Historias-de-usuario-de-Darwin-Moreno)
 
 #### Diseño
-* Diseño UML de la solución
+* [Diseño UML de la solución](Diseño-UML-de-la-solución)
 
 #### Glosario
 * Glosario
