@@ -1,4 +1,4 @@
-## Proyecto: Ordéname
+## Proyecto: Cuentas Claras
 ### Integrantes
 
 |        Nombres         |      Correo electrónico     |
