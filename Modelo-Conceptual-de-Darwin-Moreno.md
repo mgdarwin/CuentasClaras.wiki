@@ -2,4 +2,4 @@
 
 1. Diagrama de Clases
 
-![111](class-diagram%20v1.1.png)
+![1](https://github.com/mgdarwin/CuentasClaras/blob/main/class-diagram%20v1.1.png)
