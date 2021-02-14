@@ -1,7 +1,9 @@
 ## Aplicación Cuentas Claras
 La empresa SoftOne lo ha contratado para desarrollar un software llamado __“Cuentas Claras”__, que le permitirá a un usuario llevar la ___cuenta de los gastos compartidos___ que realizan grupos de viajeros en actividades como eventos, paseos, paquetes turísticos, alimentación, y otros en general, con el propósito de ___distribuir los gastos de manera equitativa___ entre todos los que participaron en la actividad. Para iniciar el contrato, la empresa lo cita a una reunión para especificar sus necesidades, como se comenta a continuación.
 
-Para utilizar este software, el usuario debe abrir una ___pantalla principal___, donde encontrará una descripción de “Cuentas Claras”, acompañada de un ___listado de actividades___ que tiene registradas. Para cada actividad tiene las opciones de abrirla, darla como terminada, editarla, o incluso, borrarla si no tiene gastos asociados. Adicionalmente debe ver una opción para crear una nueva actividad, la cual permite adicionar una actividad con un nombre asignado.
+Para utilizar este software, el usuario debe abrir una ___pantalla principal___, donde encontrará una descripción de “Cuentas Claras”, acompañada de un ___listado de actividades___ que tiene registradas. 
+
+Para cada actividad tiene las opciones de abrirla, darla como terminada, editarla, o incluso, borrarla si no tiene gastos asociados. Adicionalmente debe ver una opción para crear una nueva actividad, la cual permite adicionar una actividad con un nombre asignado.
 
 También en la pantalla principal, el usuario podrá acceder a una ___lista de viajeros existentes___ en el sistema, y desde esta lista, podrá adicionar nuevo viajero, editar su información o borrarlo si no tiene relación con algún gasto o actividad. Desde la lista de actividades, el usuario podrá incluir a otros viajeros en las actividades para registrar y compartir gastos.
 
